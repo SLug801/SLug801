@@ -72,3 +72,9 @@ I pay attention to small, everyday inconveniences, define what users actually ne
   <sub>LG U+ 유레카 백엔드 종합 프로젝트 우수상</sub>
 - B.S. in AI Computer Engineering, Far East University<br>
   <sub>극동대학교 AI컴퓨터공학과 졸업</sub>
+
+<br>
+
+### GitHub Stats
+
+<img height="170" src="./profile/stats.svg" alt="GitHub stats" />
