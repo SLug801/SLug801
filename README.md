@@ -8,7 +8,7 @@
 
 <br>
 
-### 기술 스택 <sub>Tech Stack</sub>
+### 기술 스택 <br><sub>Tech Stack</sub>
 
 **Backend**<br>
 <img src="https://img.shields.io/badge/Java_21-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
@@ -61,7 +61,7 @@
 
 <br>
 
-### 프로젝트 <sub>Projects</sub>
+### 프로젝트 <br><sub>Projects</sub>
 
 | 프로젝트 | 설명 | 역할 | 기간 |
 | --- | --- | --- | --- |
@@ -72,7 +72,7 @@
 
 <br>
 
-### 주요 성과 <sub>Highlights</sub>
+### 주요 성과 <br><sub>Highlights</sub>
 
 - **CI/CD** — GitHub Actions self-hosted 러너와 Tailscale로 develop 머지 시 API·배치 서버 자동 배포<br>
   <sub>Auto-deployed API and batch servers on every merge to `develop` using a self-hosted GitHub Actions runner and a Tailscale private network</sub>
@@ -85,7 +85,7 @@
 
 <br>
 
-### 교육 · 수상 <sub>Education & Awards</sub>
+### 교육 · 수상 <br><sub>Education & Awards</sub>
 
 - **LG U+ 유레카 백엔드 개발자 과정 4기** 수료 (2026.04 – 2026.10)<br>
   <sub>LG U+ URECA Backend Developer Program, 4th cohort</sub>
