@@ -18,7 +18,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_border=true&bg_color=EAF2FB&title_color=0B5CAD&icon_color=1F6FEB&text_color=24292F&ring_color=0B5CAD
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_border=true&bg_color=EAF2FB&title_color=0B5CAD&icon_color=1F6FEB&text_color=24292F&ring_color=0B5CAD          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_border=true&bg_color=EAF2FB&title_color=0B5CAD&icon_color=1F6FEB&text_color=24292F&ring_color=0B5CAD&hide_rank=true
           path: profile/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
