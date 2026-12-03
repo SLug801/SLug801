@@ -1,16 +1,17 @@
-## Jaewoo Kim · Backend Developer
+## 김재우 · 백엔드 개발자
+<sub>Jaewoo Kim · Backend Developer</sub>
 
-I start by asking **why** something is needed before deciding **what** to build.
-I pay attention to small, everyday inconveniences, define what users actually need, and build it myself — mostly with Java and Spring.
-
-무엇을 만들지보다 **왜 필요한지**를 먼저 고민합니다.
+무엇을 만들지보다 **왜 필요한지**를 먼저 고민합니다.<br>
 일상의 작은 불편을 눈여겨보고, 사용자가 정말 원하는 것이 무엇인지 정의한 뒤 Java와 Spring으로 직접 구현합니다.
+
+<sub>I start by asking why something is needed before deciding what to build.<br>
+I pay attention to small, everyday inconveniences, define what users actually need, and build it myself — mostly with Java and Spring.</sub>
 
 [![Gmail](https://img.shields.io/badge/jw7581171@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jw7581171@gmail.com)
 
 <br>
 
-### Tech Stack
+### 기술 스택 <sub>Tech Stack</sub>
 
 **Backend**<br>
 <img src="https://img.shields.io/badge/Java_21-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
@@ -24,54 +25,75 @@ I pay attention to small, everyday inconveniences, define what users actually ne
 
 **Data & Messaging**<br>
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
 <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
 <img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
 
-**DevOps & Tools**<br>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+**Cloud & DevOps**<br>
+<img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AWS_RDS-527FFF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
 <img src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white"/>
+
+**Test & Monitoring**<br>
+<img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white"/>
+<img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
+
+**AI**<br>
+<img src="https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-0B5CAD?style=for-the-badge"/>
+
+**Frontend & Etc.**<br>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+
+**Collaboration**<br>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=white"/>
+<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
 
 <br>
 
-### Projects
+### 프로젝트 <sub>Projects</sub>
 
-| Project | Description | Role | Period |
+| 프로젝트 | 설명 | 역할 | 기간 |
 | --- | --- | --- | --- |
-| **[SteamIron](https://github.com/Ureca-SteamIron/SteamIron-BE)**<br>스팀다리미 | Sends a Discord DM when a wishlisted Steam game hits the user's target price<br><sub>찜한 Steam 게임이 내가 정한 가격이 되면 Discord DM으로 알려주는 서비스</sub> | Team lead · Planning · Auth, price batch, notifications, CI/CD<br><sub>팀장 · 기획 · 인증, 가격 수집 배치, 알림, CI/CD</sub> | 2026.07 |
-| **[CLUTCH](https://github.com/seok-cess/Clutch-BE)**<br>*Excellence Award* | First-come coupon system that opens coupons the moment a pentakill or first blood happens in a live LoL esports match<br><sub>경기 중 펜타킬·첫 킬이 일어난 순간에 열리는 LoL e스포츠 연계 선착순 쿠폰 시스템</sub> | Co-lead · Domain planning · Match data, coupon triggers<br><sub>공동 팀장 · 도메인 기획 · 경기 데이터, 쿠폰 트리거</sub> | 2026.08 |
-| **[VITA](https://github.com/VITA-500/Vita-BE)** | AI support service that answers telecom FAQs with RAG and guides users to nearby stores<br><sub>통신사 FAQ를 RAG로 답변하고 가까운 매장을 안내하는 AI 상담 서비스</sub> | Architecture · Conventions · Auth & security<br><sub>아키텍처 · 공통 규약 · 인증·보안</sub> | 2026.09 – 10 |
-| **[youtube-to-pdf](https://github.com/SLug801/youtube-to-pdf)** | Desktop app that stitches scrolling sheet-music videos into a single PDF score · personal practice tool, not distributed<br><sub>악보 영상을 한 장의 악보로 이어 붙여 PDF로 만드는 개인 연습용 데스크톱 앱 (비배포)</sub> | Solo project<br><sub>개인 프로젝트</sub> | 2026.06 – 09 |
+| **[스팀다리미](https://github.com/Ureca-SteamIron/SteamIron-BE)**<br><sub>SteamIron</sub> | 찜한 게임이 목표가에 닿으면 Discord DM으로 알림<br><sub>Discord DM alert when a wishlisted Steam game hits your target price</sub> | 팀장 · 기획<br>인증 · 배치 · 알림<br>CI/CD | 2026.07 |
+| **[CLUTCH](https://github.com/seok-cess/Clutch-BE)**<br>**우수상**<br><sub>Excellence Award</sub> | 펜타킬·첫 킬 순간에 열리는 e스포츠 선착순 쿠폰<br><sub>First-come coupons opened by live LoL esports events</sub> | 공동 팀장 · 기획<br>경기 데이터<br>쿠폰 트리거 | 2026.08 |
+| **[VITA](https://github.com/VITA-500/Vita-BE)** | FAQ 기반 AI 상담 · 매장 안내 서비스<br><sub>RAG-based telecom FAQ support and store finder</sub> | 아키텍처 · 공통<br>인증 · 보안 | 2026.09–10 |
+| **[악보 PDF 변환기](https://github.com/SLug801/youtube-to-pdf)**<br><sub>youtube-to-pdf</sub> | 악보 영상을 이어 붙여 PDF로 만드는 연습용 앱<br><sub>Stitches sheet-music videos into one PDF (personal, not distributed)</sub> | 개인 프로젝트 | 2026.06–09 |
 
 <br>
 
-### Highlights
+### 주요 성과 <sub>Highlights</sub>
 
-- **CI/CD** — Auto-deployed API and batch servers on every merge to `develop` using a self-hosted GitHub Actions runner and a Tailscale private network<br>
-  <sub>GitHub Actions self-hosted 러너와 Tailscale로 develop 머지 시 API·배치 서버 자동 배포</sub>
-- **Idempotent notifications** — Blocked duplicate DMs with an event key and a MongoDB unique index<br>
-  <sub>eventKey와 MongoDB 유니크 인덱스로 같은 알림의 중복 발송 차단</sub>
-- **Real-time data** — Polled a live match API every second, detected in-game events, and decoupled detection from coupon issuance through an interface<br>
-  <sub>외부 경기 API를 1초 간격으로 수집해 사건을 감지하고, 감지와 쿠폰 발급을 인터페이스로 분리</sub>
-- **Security** — Issued JWTs as HttpOnly cookies and defended against CSRF with token validation under `SameSite=None`<br>
-  <sub>JWT를 HttpOnly 쿠키로 발급하고, SameSite=None 환경의 CSRF를 토큰 검증으로 방어</sub>
-- **Measured decisions** — Evaluated English-translated retrieval on a 200-question set (nDCG@10 76.2% vs 77.4% baseline) and chose not to adopt it<br>
-  <sub>영어 번역 검색을 200문항 평가셋으로 측정해(nDCG@10 76.2%, 원문 77.4%) 도입하지 않기로 결정</sub>
+- **CI/CD** — GitHub Actions self-hosted 러너와 Tailscale로 develop 머지 시 API·배치 서버 자동 배포<br>
+  <sub>Auto-deployed API and batch servers on every merge to `develop` using a self-hosted GitHub Actions runner and a Tailscale private network</sub>
+- **중복 발송 방지** — eventKey와 MongoDB 유니크 인덱스로 같은 알림의 중복 발송 차단<br>
+  <sub>Blocked duplicate DMs with an event key and a MongoDB unique index</sub>
+- **실시간 데이터** — 외부 경기 API를 1초 간격으로 수집해 사건을 감지하고, 감지와 쿠폰 발급을 인터페이스로 분리<br>
+  <sub>Polled a live match API every second, detected in-game events, and decoupled detection from coupon issuance through an interface</sub>
+- **보안** — JWT를 HttpOnly 쿠키로 발급하고, SameSite=None 환경의 CSRF를 토큰 검증으로 방어<br>
+  <sub>Issued JWTs as HttpOnly cookies and defended against CSRF with token validation under `SameSite=None`</sub>
 
 <br>
 
-### Education & Awards
+### 교육 · 수상 <sub>Education & Awards</sub>
 
-- **LG U+ URECA Backend Developer Program**, 4th cohort (2026.04 – 2026.10)<br>
-  <sub>LG U+ 유레카 백엔드 개발자 과정 4기 수료</sub>
-- **Excellence Award**, LG U+ URECA Backend Final Project (2026.09) — CLUTCH<br>
-  <sub>LG U+ 유레카 백엔드 종합 프로젝트 우수상</sub>
-- B.S. in AI Computer Engineering, Far East University<br>
-  <sub>극동대학교 AI컴퓨터공학과 졸업</sub>
+- **LG U+ 유레카 백엔드 개발자 과정 4기** 수료 (2026.04 – 2026.10)<br>
+  <sub>LG U+ URECA Backend Developer Program, 4th cohort</sub>
+- **LG U+ 유레카 종합프로젝트 경진대회 우수상** (2026.09) — CLUTCH<br>
+  <sub>Excellence Award, LG U+ URECA Final Project Competition</sub>
 
 <br>
 
