@@ -1,11 +1,8 @@
-## 김재우 · 백엔드 개발자
-<sub>Jaewoo Kim · Backend Developer</sub>
+### Jaewoo Kim · Backend Developer
 
-무엇을 만들지보다 **왜 필요한지**를 먼저 고민합니다.<br>
-일상의 작은 불편을 눈여겨보고, 사용자가 정말 원하는 것이 무엇인지 정의한 뒤 Java와 Spring으로 직접 구현합니다.
+무엇을 만들지보다 왜 필요한지를 먼저 고민합니다.<br> 기능을 정하기 전에 사용자가 정말 원하는 것이 무엇인지부터 정의하고, Java와 Spring으로 직접 구현합니다.<br> 평소에는 일상의 작은 불편을 눈여겨보며 직접 만들어 쓰고 싶은 것들을 찾습니다.
 
-<sub>I start by asking why something is needed before deciding what to build.<br>
-I pay attention to small, everyday inconveniences, define what users actually need, and build it myself — mostly with Java and Spring.</sub>
+<sub>I start by asking why something is needed before deciding what to build.<br> Before choosing features, I define what users actually need, then build it myself with Java and Spring.<br> In everyday life, I keep an eye out for small inconveniences and look for things worth building for myself.</sub>
 
 [![Gmail](https://img.shields.io/badge/jw7581171@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jw7581171@gmail.com)
 
