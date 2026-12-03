@@ -69,7 +69,7 @@ I pay attention to small, everyday inconveniences, define what users actually ne
 | 프로젝트 | 설명 | 역할 | 기간 |
 | --- | --- | --- | --- |
 | **[스팀다리미](https://github.com/Ureca-SteamIron/SteamIron-BE)**<br><sub>SteamIron</sub> | 찜한 게임이 목표가에 닿으면 Discord DM으로 알림<br><sub>Discord DM alert when a wishlisted Steam game hits your target price</sub> | 팀장 · 기획<br>인증 · 배치 · 알림<br>CI/CD | 2026.07 |
-| **[CLUTCH](https://github.com/seok-cess/Clutch-BE)**<br>**우수상**<br><sub>Excellence Award</sub> | 펜타킬·첫 킬 순간에 열리는 e스포츠 선착순 쿠폰<br><sub>First-come coupons opened by live LoL esports events</sub> | 공동 팀장 · 기획<br>경기 데이터<br>쿠폰 트리거 | 2026.08 |
+| **[CLUTCH](https://github.com/seok-cess/Clutch-BE)**<br>**우수상**<br><sub>Excellence Award</sub> | 펜타킬·첫 킬 순간에 열리는 e스포츠 선착순 쿠폰<br><sub>First-come coupons opened by live LoL esports events</sub> | 도메인 기획 리드 · 기획<br>경기 데이터<br>쿠폰 트리거 | 2026.08 |
 | **[VITA](https://github.com/VITA-500/Vita-BE)** | FAQ 기반 AI 상담 · 매장 안내 서비스<br><sub>RAG-based telecom FAQ support and store finder</sub> | 아키텍처 · 공통<br>인증 · 보안 | 2026.09–10 |
 | **[악보 PDF 변환기](https://github.com/SLug801/youtube-to-pdf)**<br><sub>youtube-to-pdf</sub> | 악보 영상을 이어 붙여 PDF로 만드는 연습용 앱<br><sub>Stitches sheet-music videos into one PDF (personal, not distributed)</sub> | 개인 프로젝트 | 2026.06–09 |
 
