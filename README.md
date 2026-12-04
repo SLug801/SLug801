@@ -1,22 +1,22 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0B2E59,50:0B5CAD,100:3C8DE0&section=header&text=Jaewoo%20Kim&fontColor=ffffff&fontSize=70&fontAlignY=40&desc=Backend%20Developer&descSize=20&descAlignY=60" width="100%" />
-
-
-
-<div align="center">
  
-### 무엇을 만들지보다 왜 필요한지를 먼저 고민합니다
+<h3 align="center">무엇을 만들지보다 왜 필요한지를 먼저 고민합니다</h3>
  
+<p align="center">
 기능을 정하기 전에 사용자가 정말 원하는 것이 무엇인지부터 정의하고, Java와 Spring으로 직접 구현합니다.<br>
 평소에는 일상의 작은 불편을 눈여겨보며 직접 만들어 쓰고 싶은 것들을 찾습니다.
+</p>
  
-<sub>I start by asking why something is needed before deciding what to build.<br>
+<p align="center"><sub>
+I start by asking why something is needed before deciding what to build.<br>
 Before choosing features, I define what users actually need, then build it myself with Java and Spring.<br>
-In everyday life, I keep an eye out for small inconveniences and look for things worth building for myself.</sub>
-<br><br>
-
+In everyday life, I keep an eye out for small inconveniences and look for things worth building for myself.
+</sub></p>
+ 
+<p align="center">
 <a href="mailto:jw7581171@gmail.com"><img src="https://img.shields.io/badge/Gmail-jw7581171@gmail.com-0B5CAD?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-</div> <br> <div align="center">
-
+</p>
+ 
 <br>
 
 ### 기술 스택 <br><sub>Tech Stack</sub>
@@ -95,19 +95,19 @@ In everyday life, I keep an eye out for small inconveniences and look for things
   </tr>
 </table>
 
-### 프로젝트 <br><sub>Projects</sub><br>
-
+### 프로젝트 <sub>Projects</sub>
+ 
 | 프로젝트 | 설명 | 역할 | 기간 |
 | --- | --- | --- | --- |
 | **[스팀다리미](https://github.com/Ureca-SteamIron/SteamIron-BE)**<br><sub>SteamIron</sub> | 찜한 게임이 목표가에 닿으면 Discord DM으로 알림<br><sub>Discord DM alert when a wishlisted Steam game hits your target price</sub> | 팀장 · 기획<br>인증 · 배치 · 알림<br>CI/CD | 2026.07 |
-| **[CLUTCH](https://github.com/seok-cess/Clutch-BE)**<br>**우수상**<br><sub>Excellence Award</sub> | 펜타킬·첫 킬 순간에 열리는 e스포츠 선착순 쿠폰<br><sub>First-come coupons opened by live LoL esports events</sub> | 도메인 기획 리드 · 기획<br>경기 데이터<br>쿠폰 트리거 | 2026.08 |
+| **[CLUTCH](https://github.com/seok-cess/Clutch-BE)**<br>**우수상**<br><sub>Excellence Award</sub> | 펜타킬·첫 킬 순간에 열리는 e스포츠 선착순 쿠폰<br><sub>First-come coupons opened by live LoL esports events</sub> | 공동 팀장 · 기획<br>경기 데이터<br>쿠폰 트리거 | 2026.08 |
 | **[VITA](https://github.com/VITA-500/Vita-BE)** | FAQ 기반 AI 상담 · 매장 안내 서비스<br><sub>RAG-based telecom FAQ support and store finder</sub> | 아키텍처 · 공통<br>인증 · 보안 | 2026.09–10 |
 | **[악보 PDF 변환기](https://github.com/SLug801/youtube-to-pdf)**<br><sub>youtube-to-pdf</sub> | 악보 영상을 이어 붙여 PDF로 만드는 연습용 앱<br><sub>Stitches sheet-music videos into one PDF (personal, not distributed)</sub> | 개인 프로젝트 | 2026.06–09 |
-
+ 
 <br>
-
-### 주요 성과 <br><sub>Highlights</sub><br>
-
+ 
+### 주요 성과 <sub>Highlights</sub>
+ 
 - **CI/CD** — GitHub Actions self-hosted 러너와 Tailscale로 develop 머지 시 API·배치 서버 자동 배포<br>
   <sub>Auto-deployed API and batch servers on every merge to `develop` using a self-hosted GitHub Actions runner and a Tailscale private network</sub>
 - **중복 발송 방지** — eventKey와 MongoDB 유니크 인덱스로 같은 알림의 중복 발송 차단<br>
@@ -116,18 +116,19 @@ In everyday life, I keep an eye out for small inconveniences and look for things
   <sub>Polled a live match API every second, detected in-game events, and decoupled detection from coupon issuance through an interface</sub>
 - **보안** — JWT를 HttpOnly 쿠키로 발급하고, SameSite=None 환경의 CSRF를 토큰 검증으로 방어<br>
   <sub>Issued JWTs as HttpOnly cookies and defended against CSRF with token validation under `SameSite=None`</sub>
-
+ 
 <br>
-
-### 교육 · 수상 <br><sub>Education & Awards</sub><br>
-
+ 
+### 교육 · 수상 <sub>Education & Awards</sub>
+ 
 - **LG U+ 유레카 백엔드 개발자 과정 4기** 수료 (2026.04 – 2026.10)<br>
   <sub>LG U+ URECA Backend Developer Program, 4th cohort</sub>
 - **LG U+ 유레카 종합프로젝트 경진대회 우수상** (2026.09) — CLUTCH<br>
   <sub>Excellence Award, LG U+ URECA Final Project Competition</sub>
+ 
 
 <br>
-
+ 
 ### GitHub Stats
-
+ 
 <img height="170" src="./profile/stats.svg" alt="GitHub stats" />
