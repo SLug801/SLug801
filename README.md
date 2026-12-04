@@ -8,59 +8,81 @@
 
 <br>
 
-### 기술 스택 <br><sub>Tech Stack</sub><br>
+### 기술 스택 <br><sub>Tech Stack</sub>
 
-**Backend**<br>
-<img src="https://img.shields.io/badge/Java_21-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring_Batch-6DB33F?style=for-the-badge&logo=spring&logoColor=white"/>
-<img src="https://img.shields.io/badge/JPA-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
-<img src="https://img.shields.io/badge/MyBatis-B22222?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-
-**Data & Messaging**<br>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-<img src="https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-
-**Cloud & DevOps**<br>
-<img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AWS_RDS-527FFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-<img src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white"/>
-
-**Test & Monitoring**<br>
-<img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white"/>
-<img src="https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white"/>
-<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
-
-**AI**<br>
-<img src="https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-<img src="https://img.shields.io/badge/RAG-0B5CAD?style=for-the-badge"/>
-
-**Frontend & Etc.**<br>
-<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-
-**Collaboration**<br>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=white"/>
-<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-
-<br>
-
+<table>
+  <tr>
+    <th>Backend</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=java" title="Java 21" alt="Java" />
+      <img src="https://skillicons.dev/icons?i=spring" title="Spring Boot" alt="Spring Boot" />
+      <img src="https://skillicons.dev/icons?i=hibernate" title="JPA (Hibernate)" alt="JPA" />
+      <img src="https://skillicons.dev/icons?i=py" title="Python" alt="Python" />
+      <img src="https://skillicons.dev/icons?i=fastapi" title="FastAPI" alt="FastAPI" /><br>
+      <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Spring_Batch-6DB33F?style=flat-square&logo=spring&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MyBatis-B22222?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <th>Data & Messaging</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=postgres" title="PostgreSQL" alt="PostgreSQL" />
+      <img src="https://skillicons.dev/icons?i=mysql" title="MySQL" alt="MySQL" />
+      <img src="https://skillicons.dev/icons?i=mongodb" title="MongoDB" alt="MongoDB" />
+      <img src="https://skillicons.dev/icons?i=redis" title="Redis" alt="Redis" />
+      <img src="https://skillicons.dev/icons?i=kafka" title="Kafka" alt="Kafka" /><br>
+      <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <th>Cloud & DevOps</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=aws" title="AWS" alt="AWS" />
+      <img src="https://skillicons.dev/icons?i=docker" title="Docker" alt="Docker" />
+      <img src="https://skillicons.dev/icons?i=githubactions" title="GitHub Actions" alt="GitHub Actions" /><br>
+      <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square"/>
+      <img src="https://img.shields.io/badge/AWS_RDS-527FFF?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <th>Test & Monitoring</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=prometheus" title="Prometheus" alt="Prometheus" />
+      <img src="https://skillicons.dev/icons?i=grafana" title="Grafana" alt="Grafana" /><br>
+      <img src="https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/k6-7D64FF?style=flat-square&logo=k6&logoColor=white"/>
+    </td>
+  </tr>
+  <tr>
+    <th>AI</th>
+    <td>
+      <img src="https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=flat-square"/>
+      <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white"/>
+      <img src="https://img.shields.io/badge/RAG-0B5CAD?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <th>Frontend & Etc.</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=react" title="React" alt="React" />
+      <img src="https://skillicons.dev/icons?i=nextjs" title="Next.js" alt="Next.js" />
+      <img src="https://skillicons.dev/icons?i=ts" title="TypeScript" alt="TypeScript" />
+      <img src="https://skillicons.dev/icons?i=electron" title="Electron" alt="Electron" />
+      <img src="https://skillicons.dev/icons?i=opencv" title="OpenCV" alt="OpenCV" />
+    </td>
+  </tr>
+  <tr>
+    <th>Collaboration</th>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git" title="Git" alt="Git" />
+      <img src="https://skillicons.dev/icons?i=notion" title="Notion" alt="Notion" /><br>
+      <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black"/>
+      <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white"/>
+    </td>
+  </tr>
+</table>
 ### 프로젝트 <br><sub>Projects</sub><br>
 
 | 프로젝트 | 설명 | 역할 | 기간 |
