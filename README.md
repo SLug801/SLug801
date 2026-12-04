@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:0B2E59,50:0B5CAD,100:3C8DE0&section=header&text=Jaewoo%20Kim&fontColor=ffffff&fontSize=70&fontAlignY=40&desc=Backend%20Developer&descSize=20&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0B2E59,50:0B5CAD,100:3C8DE0&section=header&text=Jaewoo%20Kim&fontColor=ffffff&fontSize=60&fontAlignY=35&desc=Backend%20Developer&descSize=18&descAlignY=56" width="100%" />
  
 <h3 align="center">무엇을 만들지보다 왜 필요한지를 먼저 고민합니다</h3>
  
