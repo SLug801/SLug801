@@ -3,13 +3,13 @@
 <h3 align="center">무엇을 만들지보다 왜 필요한지를 먼저 고민합니다</h3>
  
 <p align="center">
-기능을 정하기 전에 사용자가 정말 원하는 것이 무엇인지부터 정의하고, Java와 Spring으로 직접 구현합니다.<br>
-평소에는 일상의 작은 불편을 눈여겨보며 직접 만들어 쓰고 싶은 것들을 찾습니다.
+기능을 정하기 전에 사용자가 정말 원하는 것이 무엇인지부터 정의하고, 구현합니다.<br>
+평소에는 일상의 작은 불편을 눈여겨보며 직접 만들어 쓰고 싶은 것들을 찾고 있습니다.
 </p>
  
 <p align="center"><sub>
 I start by asking why something is needed before deciding what to build.<br>
-Before choosing features, I define what users actually need, then build it myself with Java and Spring.<br>
+Before choosing features, I define what users actually need, then build it myself.<br>
 In everyday life, I keep an eye out for small inconveniences and look for things worth building for myself.
 </sub></p>
  
