@@ -1,6 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0B2E59,50:0B5CAD,100:3C8DE0&section=header&text=Jaewoo%20Kim&fontColor=ffffff&fontSize=60&fontAlignY=35&desc=Backend%20Developer&descSize=18&descAlignY=56" width="100%" />
  
 <h3 align="center">무엇을 만들지보다 왜 필요한지를 먼저 고민합니다</h3>
+
  
 <p align="center">
 기능을 정하기 전에 사용자가 정말 원하는 것이 무엇인지부터 정의하고, 구현합니다.<br>
