@@ -126,6 +126,10 @@ In everyday life, I keep an eye out for small inconveniences and look for things
   <sub>LG U+ URECA Backend Developer Program, 4th cohort</sub>
 - **LG U+ 유레카 종합프로젝트 경진대회 우수상** (2026.09) — CLUTCH<br>
   <sub>Excellence Award, LG U+ URECA Final Project Competition</sub>
+- **Google Cloud Skill Badge** (2026.12) — [Develop Serverless Applications on Cloud Run](https://www.credly.com/badges/0a61aa3e-96b7-4756-b5f9-7c80fcf7fb05/public_url)<br>
+  <sub>Google Cloud Skill Badge, Intermediate</sub>
+- **Anthropic Claude Code 101**  (2026.12) — [인증 확인](https://academy.claude.com/verify/01abcb36ebe169c6750db3e6aeec7443)<br>
+  <sub>Claude Academy Course Completion Badge</sub>
  
 
 <br>
